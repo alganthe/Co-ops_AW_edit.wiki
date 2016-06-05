@@ -1,0 +1,1 @@
+Check the wiki on the main repo : https://github.com/alganthe/Co-ops/wiki
